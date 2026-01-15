@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Philomedis • Your Health Companion</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="icon" href="https://php.ai/favicon.ico" />
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>Philomedis 💪</h1>
+      <p>Your friendly health & fitness assistant</p>
+    </header>
+
+    <main class="card">
+      <div class="inputs">
+        <input type="number" id="weight" placeholder="Weight (kg)" step="0.1" required />
+        <input type="number" id="height" placeholder="Height (cm)" step="0.1" required />
+        <input type="number" id="age" placeholder="Age" required />
+        
+        <select id="gender" required>
+          <option value="" disabled selected>Gender</option>
+          <option value="male">Male</option>
+          <option value="female">Female</option>
+        </select>
+
+        <select id="activity" required>
+          <option value="" disabled selected>Activity Level</option>
+          <option value="1.2">Sedentary (little/no exercise)</option>
+          <option value="1.375">Lightly active</option>
+          <option value="1.55">Moderately active</option>
+          <option value="1.725">Very active</option>
+          <option value="1.9">Extra active</option>
+        </select>
+
+        <button onclick="calculate()">Calculate My Plan</button>
+      </div>
+
+      <div id="result" class="result hidden">
+        <h2>Here’s your personalized plan!</h2>
+        <div id="output"></div>
+        <button class="secondary" onclick="resetForm()">Calculate Again</button>
+      </div>
+    </main>
+
+    <footer>
+      <p>This tool is for informational purposes only.<br>Always consult a doctor for medical advice.</p>
+    </footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
